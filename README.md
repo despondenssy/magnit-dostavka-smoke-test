@@ -2,7 +2,7 @@
 Автотест для проверки критической функциональности сервиса доставки продуктов **Магнит Доставка** (https://dostavka.magnit.ru).
 
 ## Технологии
-- Python 3.x
+- Python 3.14.3
 - Selenium WebDriver
 - WebDriver Manager
 
