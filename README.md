@@ -1,0 +1,1 @@
+# magnit-dostavka-smoke-test
